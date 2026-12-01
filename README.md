@@ -171,6 +171,13 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 </p>
 <p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Onimusha-GiveMeEverything-v1.9.1">Give Me Everything - Onimusha: Way of the Sword 1.9.1</a></p>
 
+### Dave the Diver
+
+<p>
+<a href="https://www.nexusmods.com/davethediver/mods/81"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaveTheDiver-GiveMeEverything-v1.0.0/cover.jpg" width="32%" alt="Give Me Everything - Dave the Diver"></a>
+</p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaveTheDiver-GiveMeEverything-v1.0.0">Give Me Everything - Dave the Diver 1.0.0</a></p>
+
 ## Support
 
 If you want to support what I make:
