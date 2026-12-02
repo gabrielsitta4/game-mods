@@ -145,9 +145,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Witcher 3: Wild Hunt
 
 <p>
-<a href="https://www.nexusmods.com/witcher3/mods/14155"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Witcher3-GiveMeEverything-v3.1.0/cover.jpg" width="32%" alt="Give Me Everything - The Witcher 3"></a>
+<a href="https://www.nexusmods.com/witcher3/mods/14155"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Witcher3-GiveMeEverything-v3.2.0/cover.jpg" width="32%" alt="Give Me Everything - The Witcher 3"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Witcher3-GiveMeEverything-v3.1.0">Give Me Everything - The Witcher 3 3.1.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Witcher3-GiveMeEverything-v3.2.0">Give Me Everything - The Witcher 3 3.2.0</a></p>
 
 ### Fallout 4
 
@@ -159,9 +159,8 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Elder Scrolls V: Skyrim
 
 <p>
-<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
+<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="GiveMeEverything.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.3.0">Give Me Everything - Skyrim 1.3.0</a></p>
 
 ### Onimusha: Way of the Sword
 
