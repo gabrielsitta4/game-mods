@@ -90,8 +90,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Crypt Custodian
 
 <p>
-<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="GiveMeEverything.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
+<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CryptCustodian-GiveMeEverything-v2.9.0/cover.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
 </p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CryptCustodian-GiveMeEverything-v2.9.0">Give Me Everything - Crypt Custodian 2.9.0</a></p>
 
 ### Dispatch
 
@@ -110,9 +111,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Crime Scene Cleaner
 
 <p>
-<a href="https://www.nexusmods.com/crimescenecleaner/mods/10"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CrimeSceneCleaner-GiveMeEverything-v5.9.0/cover.jpg" width="32%" alt="Give Me Everything - Crime Scene Cleaner"></a>
+<a href="https://www.nexusmods.com/crimescenecleaner/mods/10"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CrimeSceneCleaner-GiveMeEverything-v6.0.0/cover.jpg" width="32%" alt="Give Me Everything - Crime Scene Cleaner"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CrimeSceneCleaner-GiveMeEverything-v5.9.0">Give Me Everything - Crime Scene Cleaner 5.9.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CrimeSceneCleaner-GiveMeEverything-v6.0.0">Give Me Everything - Crime Scene Cleaner 6.0.0</a></p>
 
 ### Stray
 
@@ -159,8 +160,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Elder Scrolls V: Skyrim
 
 <p>
-<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="GiveMeEverything.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
+<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
 </p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.3.0">Give Me Everything - Skyrim 1.3.0</a></p>
 
 ### Onimusha: Way of the Sword
 
