@@ -90,16 +90,15 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Crypt Custodian
 
 <p>
-<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CryptCustodian-GiveMeEverything-v2.9.0/cover.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
+<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="GiveMeEverything.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CryptCustodian-GiveMeEverything-v2.9.0">Give Me Everything - Crypt Custodian 2.9.0</a></p>
 
 ### Dispatch
 
 <p>
-<a href="https://www.nexusmods.com/dispatch/mods/37"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Dispatch-GiveMeEverything-v2.9.0/cover.jpg" width="32%" alt="Give Me Everything - Dispatch"></a>
+<a href="https://www.nexusmods.com/dispatch/mods/37"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Dispatch-GiveMeEverything-v3.0.0/cover.jpg" width="32%" alt="Give Me Everything - Dispatch"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Dispatch-GiveMeEverything-v2.9.0">Give Me Everything - Dispatch 2.9.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Dispatch-GiveMeEverything-v3.0.0">Give Me Everything - Dispatch 3.0.0</a></p>
 
 ### MOUSE: P.I. For Hire
 
