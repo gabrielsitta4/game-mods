@@ -44,9 +44,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Hades
 
 <p>
-<a href="https://www.nexusmods.com/hades/mods/240"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hades-GiveMeEverything-v3.1.0/cover.jpg" width="32%" alt="Give Me Everything - Hades"></a>
+<a href="https://www.nexusmods.com/hades/mods/240"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hades-GiveMeEverything-v3.2.0/cover.jpg" width="32%" alt="Give Me Everything - Hades"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hades-GiveMeEverything-v3.1.0">Give Me Everything - Hades 3.1.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hades-GiveMeEverything-v3.2.0">Give Me Everything - Hades 3.2.0</a></p>
 
 ### Hollow Knight: Silksong
 
@@ -152,9 +152,8 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Fallout 4
 
 <p>
-<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v1.8.0/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
+<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="GiveMeEverything.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v1.8.0">Give Me Everything - Fallout 4 1.8.0</a></p>
 
 ### The Elder Scrolls V: Skyrim
 
