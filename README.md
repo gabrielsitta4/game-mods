@@ -199,6 +199,13 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 </p>
 <p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/ScheduleI-GiveMeEverything-v1.0.0">Give Me Everything - Schedule I 1.0.0</a></p>
 
+### Red Dead Redemption 2
+
+<p>
+<a href="https://www.nexusmods.com/reddeadredemption2/mods/12081"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/RDR2-GiveMeEverything-v1.0.0/cover.jpg" width="32%" alt="Give Me Everything - Red Dead Redemption 2"></a>
+</p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/RDR2-GiveMeEverything-v1.0.0">Give Me Everything - Red Dead Redemption 2 1.0.0</a></p>
+
 ## Support
 
 If you want to support what I make:
