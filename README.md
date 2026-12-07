@@ -209,9 +209,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Elden Ring
 
 <p>
-<a href="https://www.nexusmods.com/eldenring/mods/11863"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/EldenRing-GiveMeEverything-v1.1.1/cover.jpg" width="32%" alt="Give Me Everything - Elden Ring"></a>
+<a href="https://www.nexusmods.com/eldenring/mods/11863"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/EldenRing-GiveMeEverything-v1.1.2/cover.jpg" width="32%" alt="Give Me Everything - Elden Ring"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/EldenRing-GiveMeEverything-v1.1.1">Give Me Everything - Elden Ring 1.1.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/EldenRing-GiveMeEverything-v1.1.2">Give Me Everything - Elden Ring 1.1.2</a></p>
 
 ### Days Gone
 
