@@ -160,9 +160,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Elder Scrolls V: Skyrim
 
 <p>
-<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
+<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.3.0">Give Me Everything - Skyrim 1.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.4.0">Give Me Everything - Skyrim 1.4.0</a></p>
 
 ### Onimusha: Way of the Sword
 
