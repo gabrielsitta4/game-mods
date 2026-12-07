@@ -223,9 +223,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Devil May Cry 5
 
 <p>
-<a href="https://www.nexusmods.com/devilmaycry5/mods/4974"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DevilMayCry5-GiveMeEverything-v1.1.0/cover.jpg" width="32%" alt="Give Me Everything - Devil May Cry 5"></a>
+<a href="https://www.nexusmods.com/devilmaycry5/mods/4974"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DevilMayCry5-GiveMeEverything-v1.2.0/cover.jpg" width="32%" alt="Give Me Everything - Devil May Cry 5"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DevilMayCry5-GiveMeEverything-v1.1.0">Give Me Everything - Devil May Cry 5 1.1.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DevilMayCry5-GiveMeEverything-v1.2.0">Give Me Everything - Devil May Cry 5 1.2.0</a></p>
 
 ### GTA V Enhanced
 
