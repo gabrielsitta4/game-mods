@@ -174,9 +174,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Dave the Diver
 
 <p>
-<a href="https://www.nexusmods.com/davethediver/mods/81"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaveTheDiver-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Dave the Diver"></a>
+<a href="https://www.nexusmods.com/davethediver/mods/81"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaveTheDiver-GiveMeEverything-v1.5.0/cover.jpg" width="32%" alt="Give Me Everything - Dave the Diver"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaveTheDiver-GiveMeEverything-v1.4.0">Give Me Everything - Dave the Diver 1.4.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaveTheDiver-GiveMeEverything-v1.5.0">Give Me Everything - Dave the Diver 1.5.0</a></p>
 
 ### Stardew Valley
 
