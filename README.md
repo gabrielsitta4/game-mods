@@ -7,6 +7,12 @@
 <a href="https://discord.gg/VcuRghJJMh"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
+<p align="center">
+<a href="https://next.nexusmods.com/profile/opaaaaaaaaaaaa/mods"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgabrielsitta4%2Fgabrielsitta4%2Fstats%2Fstats.json&style=for-the-badge&color=24292F&query=%24.mods&label=mods%20on%20Nexus" alt="Mods on Nexus"></a>
+<a href="https://next.nexusmods.com/profile/opaaaaaaaaaaaa/mods"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgabrielsitta4%2Fgabrielsitta4%2Fstats%2Fstats.json&style=for-the-badge&color=24292F&query=%24.games&label=games" alt="Games"></a>
+<a href="https://next.nexusmods.com/profile/opaaaaaaaaaaaa/mods"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgabrielsitta4%2Fgabrielsitta4%2Fstats%2Fstats.json&style=for-the-badge&color=24292F&query=%24.downloads&label=downloads" alt="Downloads"></a>
+</p>
+
 Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a cover to open the mod page. The latest zip of each mod is linked below its game.
 
 ### Cyberpunk 2077
