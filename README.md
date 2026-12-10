@@ -243,9 +243,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Dying Light 2
 
 <p>
-<a href="https://www.nexusmods.com/dyinglight2/mods/2126"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DyingLight2-GiveMeEverything-v1.0.0/cover.jpg" width="32%" alt="Give Me Everything - Dying Light 2"></a>
+<a href="https://www.nexusmods.com/dyinglight2/mods/2126"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DyingLight2-GiveMeEverything-v1.1.0/cover.jpg" width="32%" alt="Give Me Everything - Dying Light 2"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DyingLight2-GiveMeEverything-v1.0.0">Give Me Everything - Dying Light 2 1.0.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DyingLight2-GiveMeEverything-v1.1.0">Give Me Everything - Dying Light 2 1.1.0</a></p>
 
 ## Support
 
