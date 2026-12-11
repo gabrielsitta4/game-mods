@@ -194,9 +194,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Hogwarts Legacy
 
 <p>
-<a href="https://www.nexusmods.com/hogwartslegacy/mods/2682"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/HogwartsLegacy-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Hogwarts Legacy"></a>
+<a href="https://www.nexusmods.com/hogwartslegacy/mods/2682"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/HogwartsLegacy-GiveMeEverything-v1.5.0/cover.jpg" width="32%" alt="Give Me Everything - Hogwarts Legacy"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/HogwartsLegacy-GiveMeEverything-v1.4.0">Give Me Everything - Hogwarts Legacy 1.4.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/HogwartsLegacy-GiveMeEverything-v1.5.0">Give Me Everything - Hogwarts Legacy 1.5.0</a></p>
 
 ### Schedule I
 
