@@ -96,9 +96,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Crypt Custodian
 
 <p>
-<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CryptCustodian-GiveMeEverything-v3.0.0/cover.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
+<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CryptCustodian-GiveMeEverything-v3.1.0/cover.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CryptCustodian-GiveMeEverything-v3.0.0">Give Me Everything - Crypt Custodian 3.0.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CryptCustodian-GiveMeEverything-v3.1.0">Give Me Everything - Crypt Custodian 3.1.0</a></p>
 
 ### Dispatch
 
@@ -152,30 +152,30 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Witcher 3: Wild Hunt
 
 <p>
-<a href="https://www.nexusmods.com/witcher3/mods/14155"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Witcher3-GiveMeEverything-v3.4.1/cover.jpg" width="32%" alt="Give Me Everything - The Witcher 3"></a>
+<a href="https://www.nexusmods.com/witcher3/mods/14155"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Witcher3-GiveMeEverything-v3.5.0/cover.jpg" width="32%" alt="Give Me Everything - The Witcher 3"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Witcher3-GiveMeEverything-v3.4.1">Give Me Everything - The Witcher 3 3.4.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Witcher3-GiveMeEverything-v3.5.0">Give Me Everything - The Witcher 3 3.5.0</a></p>
 
 ### Fallout 4
 
 <p>
-<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v1.9.0/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
+<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v2.0.0/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v1.9.0">Give Me Everything - Fallout 4 1.9.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v2.0.0">Give Me Everything - Fallout 4 2.0.0</a></p>
 
 ### The Elder Scrolls V: Skyrim
 
 <p>
-<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
+<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.5.0/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.4.0">Give Me Everything - Skyrim 1.4.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.5.0">Give Me Everything - Skyrim 1.5.0</a></p>
 
 ### Onimusha: Way of the Sword
 
 <p>
-<a href="https://www.nexusmods.com/onimushawayofthesword/mods/363"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Onimusha-GiveMeEverything-v2.1.0/cover.jpg" width="32%" alt="Give Me Everything - Onimusha: Way of the Sword"></a>
+<a href="https://www.nexusmods.com/onimushawayofthesword/mods/363"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Onimusha-GiveMeEverything-v2.2.0/cover.jpg" width="32%" alt="Give Me Everything - Onimusha: Way of the Sword"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Onimusha-GiveMeEverything-v2.1.0">Give Me Everything - Onimusha: Way of the Sword 2.1.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Onimusha-GiveMeEverything-v2.2.0">Give Me Everything - Onimusha: Way of the Sword 2.2.0</a></p>
 
 ### Dave the Diver
 
@@ -208,44 +208,44 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Red Dead Redemption 2
 
 <p>
-<a href="https://www.nexusmods.com/reddeadredemption2/mods/12081"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/RDR2-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Red Dead Redemption 2"></a>
+<a href="https://www.nexusmods.com/reddeadredemption2/mods/12081"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/RDR2-GiveMeEverything-v1.5.0/cover.jpg" width="32%" alt="Give Me Everything - Red Dead Redemption 2"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/RDR2-GiveMeEverything-v1.4.0">Give Me Everything - Red Dead Redemption 2 1.4.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/RDR2-GiveMeEverything-v1.5.0">Give Me Everything - Red Dead Redemption 2 1.5.0</a></p>
 
 ### Elden Ring
 
 <p>
-<a href="https://www.nexusmods.com/eldenring/mods/11863"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/EldenRing-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - Elden Ring"></a>
+<a href="https://www.nexusmods.com/eldenring/mods/11863"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/EldenRing-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Elden Ring"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/EldenRing-GiveMeEverything-v1.3.0">Give Me Everything - Elden Ring 1.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/EldenRing-GiveMeEverything-v1.4.0">Give Me Everything - Elden Ring 1.4.0</a></p>
 
 ### Days Gone
 
 <p>
-<a href="https://www.nexusmods.com/daysgone/mods/1066"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaysGone-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - Days Gone"></a>
+<a href="https://www.nexusmods.com/daysgone/mods/1066"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaysGone-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Days Gone"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaysGone-GiveMeEverything-v1.3.0">Give Me Everything - Days Gone 1.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaysGone-GiveMeEverything-v1.4.0">Give Me Everything - Days Gone 1.4.0</a></p>
 
 ### Devil May Cry 5
 
 <p>
-<a href="https://www.nexusmods.com/devilmaycry5/mods/4974"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DevilMayCry5-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - Devil May Cry 5"></a>
+<a href="https://www.nexusmods.com/devilmaycry5/mods/4974"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DevilMayCry5-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Devil May Cry 5"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DevilMayCry5-GiveMeEverything-v1.3.0">Give Me Everything - Devil May Cry 5 1.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DevilMayCry5-GiveMeEverything-v1.4.0">Give Me Everything - Devil May Cry 5 1.4.0</a></p>
 
 ### GTA V Enhanced
 
 <p>
-<a href="https://www.nexusmods.com/gta5enhanced/mods/2132"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/GTAV-GiveMeEverything-v1.3.0/cover.jpg" width="32%" alt="Give Me Everything - GTA V Enhanced"></a>
+<a href="https://www.nexusmods.com/gta5enhanced/mods/2132"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/GTAV-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - GTA V Enhanced"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/GTAV-GiveMeEverything-v1.3.0">Give Me Everything - GTA V Enhanced 1.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/GTAV-GiveMeEverything-v1.4.0">Give Me Everything - GTA V Enhanced 1.4.0</a></p>
 
 ### Dying Light 2
 
 <p>
-<a href="https://www.nexusmods.com/dyinglight2/mods/2126"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DyingLight2-GiveMeEverything-v1.1.0/cover.jpg" width="32%" alt="Give Me Everything - Dying Light 2"></a>
+<a href="https://www.nexusmods.com/dyinglight2/mods/2126"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DyingLight2-GiveMeEverything-v1.2.0/cover.jpg" width="32%" alt="Give Me Everything - Dying Light 2"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DyingLight2-GiveMeEverything-v1.1.0">Give Me Everything - Dying Light 2 1.1.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DyingLight2-GiveMeEverything-v1.2.0">Give Me Everything - Dying Light 2 1.2.0</a></p>
 
 ## Support
 
