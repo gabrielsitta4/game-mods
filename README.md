@@ -245,6 +245,13 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 </p>
 <p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DyingLight2-GiveMeEverything-v1.4.0">Give Me Everything - Dying Light 2 1.4.0</a></p>
 
+### The Binding of Isaac
+
+<p>
+<a href="https://www.nexusmods.com/thebindingofisaacrebirth/mods/163"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/BindingOfIsaac-GiveMeEverything-v1.0.0/cover.jpg" width="32%" alt="Give Me Everything - The Binding of Isaac"></a>
+</p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/BindingOfIsaac-GiveMeEverything-v1.0.0">Give Me Everything - The Binding of Isaac 1.0.0</a></p>
+
 ## Support
 
 If you want to support what I make:
