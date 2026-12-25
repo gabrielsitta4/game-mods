@@ -108,9 +108,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### MOUSE: P.I. For Hire
 
 <p>
-<a href="https://www.nexusmods.com/mousepiforhire/mods/23"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/MOUSE-GiveMeEverything-v4.2.2/cover.jpg" width="32%" alt="Give Me Everything - MOUSE"></a>
+<a href="https://www.nexusmods.com/mousepiforhire/mods/23"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/MOUSE-GiveMeEverything-v4.3.0/cover.jpg" width="32%" alt="Give Me Everything - MOUSE"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/MOUSE-GiveMeEverything-v4.2.2">Give Me Everything - MOUSE 4.2.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/MOUSE-GiveMeEverything-v4.3.0">Give Me Everything - MOUSE 4.3.0</a></p>
 
 ### Crime Scene Cleaner
 
