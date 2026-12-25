@@ -157,9 +157,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Fallout 4
 
 <p>
-<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v2.1.1/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
+<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v2.1.2/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v2.1.1">Give Me Everything - Fallout 4 2.1.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v2.1.2">Give Me Everything - Fallout 4 2.1.2</a></p>
 
 ### The Elder Scrolls V: Skyrim
 
