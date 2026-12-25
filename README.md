@@ -62,9 +62,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Hollow Knight
 
 <p>
-<a href="https://www.nexusmods.com/hollowknight/mods/193"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/HollowKnight-GiveMeEverything-v4.3.1/cover.jpg" width="32%" alt="Give Me Everything - Hollow Knight"></a>
+<a href="https://www.nexusmods.com/hollowknight/mods/193"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/HollowKnight-GiveMeEverything-v4.3.2/cover.jpg" width="32%" alt="Give Me Everything - Hollow Knight"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/HollowKnight-GiveMeEverything-v4.3.1">Give Me Everything - Hollow Knight 4.3.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/HollowKnight-GiveMeEverything-v4.3.2">Give Me Everything - Hollow Knight 4.3.2</a></p>
 
 ### Cuphead
 
