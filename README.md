@@ -55,9 +55,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Hollow Knight: Silksong
 
 <p>
-<a href="https://www.nexusmods.com/hollowknightsilksong/mods/1215"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Silksong-GiveMeEverything-v6.2.1/cover.jpg" width="32%" alt="Give Me Everything - Silksong"></a>
+<a href="https://www.nexusmods.com/hollowknightsilksong/mods/1215"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Silksong-GiveMeEverything-v6.2.2/cover.jpg" width="32%" alt="Give Me Everything - Silksong"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Silksong-GiveMeEverything-v6.2.1">Give Me Everything - Silksong 6.2.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Silksong-GiveMeEverything-v6.2.2">Give Me Everything - Silksong 6.2.2</a></p>
 
 ### Hollow Knight
 
