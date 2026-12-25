@@ -18,46 +18,46 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Cyberpunk 2077
 
 <p>
-<a href="https://www.nexusmods.com/cyberpunk2077/mods/32572"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-DroneCompanion-v9.0.0/cover.jpg" width="32%" alt="Drone Companion"></a>
-<a href="https://www.nexusmods.com/cyberpunk2077/mods/31460"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-GiveMeEverything-v9.7.0/cover.jpg" width="32%" alt="Give Me Everything - Cyberpunk 2077"></a>
+<a href="https://www.nexusmods.com/cyberpunk2077/mods/32572"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-DroneCompanion-v9.1.0/cover.jpg" width="32%" alt="Drone Companion"></a>
+<a href="https://www.nexusmods.com/cyberpunk2077/mods/31460"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-GiveMeEverything-v9.8.0/cover.jpg" width="32%" alt="Give Me Everything - Cyberpunk 2077"></a>
 <a href="https://www.nexusmods.com/cyberpunk2077/mods/31784"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-QuestGuide-v1.6.1/cover.jpg" width="32%" alt="QuestGuide"></a>
 <a href="https://www.nexusmods.com/cyberpunk2077/mods/31702"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-BestInSlot-v1.7.1/cover.jpg" width="32%" alt="BestInSlot"></a>
 <a href="https://www.nexusmods.com/cyberpunk2077/mods/31610"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-FindMyRide-v1.9.1/cover.jpg" width="32%" alt="FindMyRide"></a>
-<a href="https://www.nexusmods.com/cyberpunk2077/mods/31701"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-UnequipMods-v1.8.1/cover.jpg" width="32%" alt="UnequipMods"></a>
+<a href="https://www.nexusmods.com/cyberpunk2077/mods/31701"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cyberpunk-UnequipMods-v1.9.0/cover.jpg" width="32%" alt="UnequipMods"></a>
 <a href="https://www.nexusmods.com/games/cyberpunk2077/collections/wquwq8"><img src="NightCityFullyLoaded.jpg" width="32%" alt="Night City, Fully Loaded"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-DroneCompanion-v9.0.0">Drone Companion 9.0.0</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-GiveMeEverything-v9.7.0">Give Me Everything - Cyberpunk 2077 9.7.0</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-QuestGuide-v1.6.1">QuestGuide 1.6.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-BestInSlot-v1.7.1">BestInSlot 1.7.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-FindMyRide-v1.9.1">FindMyRide 1.9.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-UnequipMods-v1.8.1">UnequipMods 1.8.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-DroneCompanion-v9.1.0">Drone Companion 9.1.0</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-GiveMeEverything-v9.8.0">Give Me Everything - Cyberpunk 2077 9.8.0</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-QuestGuide-v1.6.1">QuestGuide 1.6.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-BestInSlot-v1.7.1">BestInSlot 1.7.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-FindMyRide-v1.9.1">FindMyRide 1.9.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cyberpunk-UnequipMods-v1.9.0">UnequipMods 1.9.0</a></p>
 
 ### Hytale
 
 <p>
-<a href="https://www.curseforge.com/hytale/mods/god-mode-menu"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-GodMode-v1.6.0/cover.jpg" width="32%" alt="God Mode Menu"></a>
-<a href="https://www.curseforge.com/hytale/mods/nodurability"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-NoDurability-v1.3.0/cover.jpg" width="32%" alt="NoDurability"></a>
-<a href="https://www.curseforge.com/hytale/mods/void-chest"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-VoidChest-v1.2.1/cover.jpg" width="32%" alt="Void Chest"></a>
+<a href="https://www.curseforge.com/hytale/mods/god-mode-menu"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-GodMode-v1.6.1/cover.jpg" width="32%" alt="God Mode Menu"></a>
+<a href="https://www.curseforge.com/hytale/mods/nodurability"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-NoDurability-v1.3.1/cover.jpg" width="32%" alt="NoDurability"></a>
+<a href="https://www.curseforge.com/hytale/mods/void-chest"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-VoidChest-v1.2.2/cover.jpg" width="32%" alt="Void Chest"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-GodMode-v1.6.0">God Mode Menu 1.6.0</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-NoDurability-v1.3.0">NoDurability 1.3.0</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-VoidChest-v1.2.1">Void Chest 1.2.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-GodMode-v1.6.1">God Mode Menu 1.6.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-NoDurability-v1.3.1">NoDurability 1.3.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-VoidChest-v1.2.2">Void Chest 1.2.2</a></p>
 
 ### Brotato
 
 <p>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3787782867"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Brotato-GiveMeEverything-v3.3.2/cover.jpg" width="24%" alt="GiveMeEverything"></a>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3787782867"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Brotato-GiveMeEverything-v3.3.3/cover.jpg" width="24%" alt="GiveMeEverything"></a>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3769887447"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Brotato-ModOptionsTabs-v1.1.1/cover.jpg" width="24%" alt="ModOptionsTabs"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-GiveMeEverything-v3.3.2">GiveMeEverything 3.3.2</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-ModOptionsTabs-v1.1.1">ModOptionsTabs 1.1.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-GiveMeEverything-v3.3.3">GiveMeEverything 3.3.3</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-ModOptionsTabs-v1.1.1">ModOptionsTabs 1.1.1</a></p>
 
 ### Hades
 
 <p>
-<a href="https://www.nexusmods.com/hades/mods/240"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hades-GiveMeEverything-v3.5.1/cover.jpg" width="32%" alt="Give Me Everything - Hades"></a>
+<a href="https://www.nexusmods.com/hades/mods/240"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hades-GiveMeEverything-v3.5.2/cover.jpg" width="32%" alt="Give Me Everything - Hades"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hades-GiveMeEverything-v3.5.1">Give Me Everything - Hades 3.5.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hades-GiveMeEverything-v3.5.2">Give Me Everything - Hades 3.5.2</a></p>
 
 ### Hollow Knight: Silksong
 
 <p>
-<a href="https://www.nexusmods.com/hollowknightsilksong/mods/1215"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Silksong-GiveMeEverything-v6.2.3/cover.jpg" width="32%" alt="Give Me Everything - Silksong"></a>
+<a href="https://www.nexusmods.com/hollowknightsilksong/mods/1215"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Silksong-GiveMeEverything-v6.2.4/cover.jpg" width="32%" alt="Give Me Everything - Silksong"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Silksong-GiveMeEverything-v6.2.3">Give Me Everything - Silksong 6.2.3</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Silksong-GiveMeEverything-v6.2.4">Give Me Everything - Silksong 6.2.4</a></p>
 
 ### Hollow Knight
 
@@ -69,34 +69,34 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Cuphead
 
 <p>
-<a href="https://www.nexusmods.com/cuphead/mods/115"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cuphead-GiveMeEverything-v4.7.2/cover.jpg" width="32%" alt="Give Me Everything - Cuphead"></a>
+<a href="https://www.nexusmods.com/cuphead/mods/115"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cuphead-GiveMeEverything-v4.7.3/cover.jpg" width="32%" alt="Give Me Everything - Cuphead"></a>
 <a href="https://www.nexusmods.com/cuphead/mods/122"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cuphead-CupheadUltraWideBepInEx-v1.1.1/cover.jpg" width="32%" alt="Cuphead UltraWide"></a>
 <a href="https://www.nexusmods.com/cuphead/mods/173"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Cuphead-BepInExPack-v5.4.23.5/cover.jpg" width="32%" alt="BepInEx for Cuphead"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cuphead-GiveMeEverything-v4.7.2">Give Me Everything - Cuphead 4.7.2</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cuphead-CupheadUltraWideBepInEx-v1.1.1">Cuphead UltraWide 1.1.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cuphead-BepInExPack-v5.4.23.5">BepInEx for Cuphead 5.4.23.5</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cuphead-GiveMeEverything-v4.7.3">Give Me Everything - Cuphead 4.7.3</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cuphead-CupheadUltraWideBepInEx-v1.1.1">Cuphead UltraWide 1.1.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Cuphead-BepInExPack-v5.4.23.5">BepInEx for Cuphead 5.4.23.5</a></p>
 
 ### Cult of the Lamb
 
 <p>
-<a href="https://www.nexusmods.com/cultofthelamb/mods/114"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CultOfTheLamb-GiveMeEverything-v4.2.1/cover.jpg" width="32%" alt="Give Me Everything - Cult of the Lamb"></a>
+<a href="https://www.nexusmods.com/cultofthelamb/mods/114"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CultOfTheLamb-GiveMeEverything-v4.2.2/cover.jpg" width="32%" alt="Give Me Everything - Cult of the Lamb"></a>
 <a href="https://www.nexusmods.com/cultofthelamb/mods/84"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CultOfTheLamb-CultOfQoL_PTBR-v1.0.2/cover.jpg" width="32%" alt="Cult of QoL PT-BR"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-GiveMeEverything-v4.2.1">Give Me Everything - Cult of the Lamb 4.2.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-CultOfQoL_PTBR-v1.0.2">Cult of QoL PT-BR 1.0.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-GiveMeEverything-v4.2.2">Give Me Everything - Cult of the Lamb 4.2.2</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-CultOfQoL_PTBR-v1.0.2">Cult of QoL PT-BR 1.0.2</a></p>
 
 ### Nine Sols
 
 <p>
-<a href="https://www.nexusmods.com/ninesols/mods/16"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/NineSols-GiveMeEverything-v4.4.1/cover.jpg" width="32%" alt="Give Me Everything - Nine Sols"></a>
+<a href="https://www.nexusmods.com/ninesols/mods/16"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/NineSols-GiveMeEverything-v4.4.2/cover.jpg" width="32%" alt="Give Me Everything - Nine Sols"></a>
 <a href="https://www.nexusmods.com/ninesols/mods/17"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/NineSols-BepInExPack-v1.2/cover.jpg" width="32%" alt="BepInEx pack for Nine Sols"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/NineSols-GiveMeEverything-v4.4.1">Give Me Everything - Nine Sols 4.4.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/NineSols-BepInExPack-v1.2">BepInEx pack for Nine Sols 1.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/NineSols-GiveMeEverything-v4.4.2">Give Me Everything - Nine Sols 4.4.2</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/NineSols-BepInExPack-v1.2">BepInEx pack for Nine Sols 1.2</a></p>
 
 ### Crypt Custodian
 
 <p>
-<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CryptCustodian-GiveMeEverything-v3.2.1/cover.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
+<a href="https://www.nexusmods.com/cryptcustodian/mods/1"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CryptCustodian-GiveMeEverything-v3.2.2/cover.jpg" width="32%" alt="Give Me Everything - Crypt Custodian"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CryptCustodian-GiveMeEverything-v3.2.1">Give Me Everything - Crypt Custodian 3.2.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CryptCustodian-GiveMeEverything-v3.2.2">Give Me Everything - Crypt Custodian 3.2.2</a></p>
 
 ### Dispatch
 
@@ -108,16 +108,16 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### MOUSE: P.I. For Hire
 
 <p>
-<a href="https://www.nexusmods.com/mousepiforhire/mods/23"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/MOUSE-GiveMeEverything-v4.3.0/cover.jpg" width="32%" alt="Give Me Everything - MOUSE"></a>
+<a href="https://www.nexusmods.com/mousepiforhire/mods/23"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/MOUSE-GiveMeEverything-v4.3.1/cover.jpg" width="32%" alt="Give Me Everything - MOUSE"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/MOUSE-GiveMeEverything-v4.3.0">Give Me Everything - MOUSE 4.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/MOUSE-GiveMeEverything-v4.3.1">Give Me Everything - MOUSE 4.3.1</a></p>
 
 ### Crime Scene Cleaner
 
 <p>
-<a href="https://www.nexusmods.com/crimescenecleaner/mods/10"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CrimeSceneCleaner-GiveMeEverything-v6.3.2/cover.jpg" width="32%" alt="Give Me Everything - Crime Scene Cleaner"></a>
+<a href="https://www.nexusmods.com/crimescenecleaner/mods/10"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CrimeSceneCleaner-GiveMeEverything-v6.3.3/cover.jpg" width="32%" alt="Give Me Everything - Crime Scene Cleaner"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CrimeSceneCleaner-GiveMeEverything-v6.3.2">Give Me Everything - Crime Scene Cleaner 6.3.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CrimeSceneCleaner-GiveMeEverything-v6.3.3">Give Me Everything - Crime Scene Cleaner 6.3.3</a></p>
 
 ### Stray
 
@@ -150,23 +150,23 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Witcher 3: Wild Hunt
 
 <p>
-<a href="https://www.nexusmods.com/witcher3/mods/14155"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Witcher3-GiveMeEverything-v3.6.1/cover.jpg" width="32%" alt="Give Me Everything - The Witcher 3"></a>
+<a href="https://www.nexusmods.com/witcher3/mods/14155"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Witcher3-GiveMeEverything-v3.6.2/cover.jpg" width="32%" alt="Give Me Everything - The Witcher 3"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Witcher3-GiveMeEverything-v3.6.1">Give Me Everything - The Witcher 3 3.6.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Witcher3-GiveMeEverything-v3.6.2">Give Me Everything - The Witcher 3 3.6.2</a></p>
 
 ### Fallout 4
 
 <p>
-<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v2.1.2/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
+<a href="https://www.nexusmods.com/fallout4/mods/110262"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Fallout4-GiveMeEverything-v2.1.3/cover.jpg" width="32%" alt="Give Me Everything - Fallout 4"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v2.1.2">Give Me Everything - Fallout 4 2.1.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Fallout4-GiveMeEverything-v2.1.3">Give Me Everything - Fallout 4 2.1.3</a></p>
 
 ### The Elder Scrolls V: Skyrim
 
 <p>
-<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.6.2/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
+<a href="https://www.nexusmods.com/skyrimspecialedition/mods/199842"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Skyrim-GiveMeEverything-v1.6.3/cover.jpg" width="32%" alt="Give Me Everything - Skyrim"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.6.2">Give Me Everything - Skyrim 1.6.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Skyrim-GiveMeEverything-v1.6.3">Give Me Everything - Skyrim 1.6.3</a></p>
 
 ### Onimusha: Way of the Sword
 
@@ -178,9 +178,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Dave the Diver
 
 <p>
-<a href="https://www.nexusmods.com/davethediver/mods/81"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaveTheDiver-GiveMeEverything-v2.3.0/cover.jpg" width="32%" alt="Give Me Everything - Dave the Diver"></a>
+<a href="https://www.nexusmods.com/davethediver/mods/81"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaveTheDiver-GiveMeEverything-v2.3.1/cover.jpg" width="32%" alt="Give Me Everything - Dave the Diver"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaveTheDiver-GiveMeEverything-v2.3.0">Give Me Everything - Dave the Diver 2.3.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaveTheDiver-GiveMeEverything-v2.3.1">Give Me Everything - Dave the Diver 2.3.1</a></p>
 
 ### Stardew Valley
 
@@ -192,16 +192,16 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Hogwarts Legacy
 
 <p>
-<a href="https://www.nexusmods.com/hogwartslegacy/mods/2682"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/HogwartsLegacy-GiveMeEverything-v1.6.1/cover.jpg" width="32%" alt="Give Me Everything - Hogwarts Legacy"></a>
+<a href="https://www.nexusmods.com/hogwartslegacy/mods/2682"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/HogwartsLegacy-GiveMeEverything-v1.6.2/cover.jpg" width="32%" alt="Give Me Everything - Hogwarts Legacy"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/HogwartsLegacy-GiveMeEverything-v1.6.1">Give Me Everything - Hogwarts Legacy 1.6.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/HogwartsLegacy-GiveMeEverything-v1.6.2">Give Me Everything - Hogwarts Legacy 1.6.2</a></p>
 
 ### Schedule I
 
 <p>
-<a href="https://www.nexusmods.com/schedule1/mods/3364"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/ScheduleI-GiveMeEverything-v1.3.2/cover.jpg" width="32%" alt="Give Me Everything - Schedule I"></a>
+<a href="https://www.nexusmods.com/schedule1/mods/3364"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/ScheduleI-GiveMeEverything-v1.3.3/cover.jpg" width="32%" alt="Give Me Everything - Schedule I"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/ScheduleI-GiveMeEverything-v1.3.2">Give Me Everything - Schedule I 1.3.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/ScheduleI-GiveMeEverything-v1.3.3">Give Me Everything - Schedule I 1.3.3</a></p>
 
 ### Red Dead Redemption 2
 
@@ -220,23 +220,23 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Days Gone
 
 <p>
-<a href="https://www.nexusmods.com/daysgone/mods/1066"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaysGone-GiveMeEverything-v2.0.0/cover.jpg" width="32%" alt="Give Me Everything - Days Gone"></a>
+<a href="https://www.nexusmods.com/daysgone/mods/1066"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DaysGone-GiveMeEverything-v2.0.1/cover.jpg" width="32%" alt="Give Me Everything - Days Gone"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaysGone-GiveMeEverything-v2.0.0">Give Me Everything - Days Gone 2.0.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DaysGone-GiveMeEverything-v2.0.1">Give Me Everything - Days Gone 2.0.1</a></p>
 
 ### Devil May Cry 5
 
 <p>
-<a href="https://www.nexusmods.com/devilmaycry5/mods/4974"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DevilMayCry5-GiveMeEverything-v1.6.0/cover.jpg" width="32%" alt="Give Me Everything - Devil May Cry 5"></a>
+<a href="https://www.nexusmods.com/devilmaycry5/mods/4974"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DevilMayCry5-GiveMeEverything-v1.6.1/cover.jpg" width="32%" alt="Give Me Everything - Devil May Cry 5"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DevilMayCry5-GiveMeEverything-v1.6.0">Give Me Everything - Devil May Cry 5 1.6.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DevilMayCry5-GiveMeEverything-v1.6.1">Give Me Everything - Devil May Cry 5 1.6.1</a></p>
 
 ### GTA V Enhanced
 
 <p>
-<a href="https://www.nexusmods.com/gta5enhanced/mods/2132"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/GTAV-GiveMeEverything-v1.5.1/cover.jpg" width="32%" alt="Give Me Everything - GTA V Enhanced"></a>
+<a href="https://www.nexusmods.com/gta5enhanced/mods/2132"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/GTAV-GiveMeEverything-v1.6.0/cover.jpg" width="32%" alt="Give Me Everything - GTA V Enhanced"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/GTAV-GiveMeEverything-v1.5.1">Give Me Everything - GTA V Enhanced 1.5.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/GTAV-GiveMeEverything-v1.6.0">Give Me Everything - GTA V Enhanced 1.6.0</a></p>
 
 ### Dying Light 2
 
@@ -248,9 +248,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Binding of Isaac
 
 <p>
-<a href="https://www.nexusmods.com/thebindingofisaacrebirth/mods/163"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/BindingOfIsaac-GiveMeEverything-v1.0.0/cover.jpg" width="32%" alt="Give Me Everything - The Binding of Isaac"></a>
+<a href="https://www.nexusmods.com/thebindingofisaacrebirth/mods/163"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/BindingOfIsaac-GiveMeEverything-v1.0.1/cover.jpg" width="32%" alt="Give Me Everything - The Binding of Isaac"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/BindingOfIsaac-GiveMeEverything-v1.0.0">Give Me Everything - The Binding of Isaac 1.0.0</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/BindingOfIsaac-GiveMeEverything-v1.0.1">Give Me Everything - The Binding of Isaac 1.0.1</a></p>
 
 ## Support
 
