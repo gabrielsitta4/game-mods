@@ -185,9 +185,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Stardew Valley
 
 <p>
-<a href="https://www.nexusmods.com/stardewvalley/mods/56373"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/StardewValley-GiveMeEverything-v1.3.1/cover.jpg" width="32%" alt="Give Me Everything - Stardew Valley"></a>
+<a href="https://www.nexusmods.com/stardewvalley/mods/56373"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/StardewValley-GiveMeEverything-v1.4.0/cover.jpg" width="32%" alt="Give Me Everything - Stardew Valley"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/StardewValley-GiveMeEverything-v1.3.1">Give Me Everything - Stardew Valley 1.3.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/StardewValley-GiveMeEverything-v1.4.0">Give Me Everything - Stardew Valley 1.4.0</a></p>
 
 ### Hogwarts Legacy
 
