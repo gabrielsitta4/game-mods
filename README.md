@@ -40,10 +40,10 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Brotato
 
 <p>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3787782867"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Brotato-GiveMeEverything-v3.3.1/cover.jpg" width="24%" alt="GiveMeEverything"></a>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3787782867"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Brotato-GiveMeEverything-v3.3.2/cover.jpg" width="24%" alt="GiveMeEverything"></a>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3769887447"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Brotato-ModOptionsTabs-v1.1.1/cover.jpg" width="24%" alt="ModOptionsTabs"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-GiveMeEverything-v3.3.1">GiveMeEverything 3.3.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-ModOptionsTabs-v1.1.1">ModOptionsTabs 1.1.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-GiveMeEverything-v3.3.2">GiveMeEverything 3.3.2</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Brotato-ModOptionsTabs-v1.1.1">ModOptionsTabs 1.1.1</a></p>
 
 ### Hades
 
