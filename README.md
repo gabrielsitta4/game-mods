@@ -31,11 +31,11 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### Hytale
 
 <p>
-<a href="https://www.curseforge.com/hytale/mods/god-mode-menu"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-GodMode-v1.6.1/cover.jpg" width="32%" alt="God Mode Menu"></a>
+<a href="https://www.curseforge.com/hytale/mods/god-mode-menu"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-GodMode-v1.6.2/cover.jpg" width="32%" alt="God Mode Menu"></a>
 <a href="https://www.curseforge.com/hytale/mods/nodurability"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-NoDurability-v1.3.1/cover.jpg" width="32%" alt="NoDurability"></a>
 <a href="https://www.curseforge.com/hytale/mods/void-chest"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Hytale-VoidChest-v1.2.3/cover.jpg" width="32%" alt="Void Chest"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-GodMode-v1.6.1">God Mode Menu 1.6.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-NoDurability-v1.3.1">NoDurability 1.3.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-VoidChest-v1.2.3">Void Chest 1.2.3</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-GodMode-v1.6.2">God Mode Menu 1.6.2</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-NoDurability-v1.3.1">NoDurability 1.3.1</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Hytale-VoidChest-v1.2.3">Void Chest 1.2.3</a></p>
 
 ### Brotato
 
