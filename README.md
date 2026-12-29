@@ -79,9 +79,8 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 
 <p>
 <a href="https://www.nexusmods.com/cultofthelamb/mods/114"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CultOfTheLamb-GiveMeEverything-v4.2.3/cover.jpg" width="32%" alt="Give Me Everything - Cult of the Lamb"></a>
-<a href="https://www.nexusmods.com/cultofthelamb/mods/84"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CultOfTheLamb-CultOfQoL_PTBR-v1.0.2/cover.jpg" width="32%" alt="Cult of QoL PT-BR"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-GiveMeEverything-v4.2.3">Give Me Everything - Cult of the Lamb 4.2.3</a> · <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-CultOfQoL_PTBR-v1.0.2">Cult of QoL PT-BR 1.0.2</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CultOfTheLamb-GiveMeEverything-v4.2.3">Give Me Everything - Cult of the Lamb 4.2.3</a></p>
 
 ### Nine Sols
 
@@ -118,27 +117,6 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 <a href="https://www.nexusmods.com/crimescenecleaner/mods/10"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/CrimeSceneCleaner-GiveMeEverything-v6.3.4/cover.jpg" width="32%" alt="Give Me Everything - Crime Scene Cleaner"></a>
 </p>
 <p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/CrimeSceneCleaner-GiveMeEverything-v6.3.4">Give Me Everything - Crime Scene Cleaner 6.3.4</a></p>
-
-### Stray
-
-<p>
-<a href="https://www.nexusmods.com/stray/mods/390"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/Stray-DefluxorNoOverheat-v1.0.0/cover.jpg" width="32%" alt="Defluxor No Overheat"></a>
-</p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/Stray-DefluxorNoOverheat-v1.0.0">Defluxor No Overheat 1.0.0</a></p>
-
-### Dying Light
-
-<p>
-<a href="https://www.nexusmods.com/dyinglight/mods/1676"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/DyingLight-UltrawideUI-v1.0.0/cover.jpg" width="32%" alt="UltrawideUI"></a>
-</p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/DyingLight-UltrawideUI-v1.0.0">UltrawideUI 1.0.0</a></p>
-
-### Tricky Towers
-
-<p>
-<a href="https://www.nexusmods.com/trickytowers/mods/7"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/TrickyTowers-OfflineBots-v1.1.0/cover.jpg" width="32%" alt="Offline Bots"></a>
-</p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/TrickyTowers-OfflineBots-v1.1.0">Offline Bots 1.1.0</a></p>
 
 ### Black Myth: Wukong
 
@@ -248,9 +226,9 @@ Mods I made and published on Nexus Mods, CurseForge and Steam Workshop. Click a 
 ### The Binding of Isaac
 
 <p>
-<a href="https://www.nexusmods.com/thebindingofisaacrebirth/mods/163"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/BindingOfIsaac-GiveMeEverything-v1.0.1/cover.jpg" width="32%" alt="Give Me Everything - The Binding of Isaac"></a>
+<a href="https://www.nexusmods.com/thebindingofisaacrebirth/mods/163"><img src="https://github.com/gabrielsitta4/game-mods/releases/download/BindingOfIsaac-GiveMeEverything-v1.0.2/cover.jpg" width="32%" alt="Give Me Everything - The Binding of Isaac"></a>
 </p>
-<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/BindingOfIsaac-GiveMeEverything-v1.0.1">Give Me Everything - The Binding of Isaac 1.0.1</a></p>
+<p>Download: <a href="https://github.com/gabrielsitta4/game-mods/releases/tag/BindingOfIsaac-GiveMeEverything-v1.0.2">Give Me Everything - The Binding of Isaac 1.0.2</a></p>
 
 ## Support
 
